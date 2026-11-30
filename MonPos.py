@@ -10,6 +10,9 @@ BASE_DIR= Path(r"C:/Users/Samski/Documents/Мониторинг поставщи
 TRANFORM_DIR=Path(r'C:/Users/Samski/Documents/Мониторинг поставщиков/Обработка')
 TU_DIR=Path(r'C:/Users/Samski/Documents/Мониторинг поставщиков/Обработка/Запрос ТУ')
 Sql_Base_dir=Path(r"C:/Users/Samski/metabase-data/MonPos.db")
+TU_ANS_DIR=Path(r'C:/Users/Samski/Documents/Мониторинг поставщиков/Обработка/Ответы ТУ')
+
+
 
 def read_exel_lwreport():
     return  pd.read_excel(BASE_DIR/'3LWReport.xlsx', sheet_name='Данные')
